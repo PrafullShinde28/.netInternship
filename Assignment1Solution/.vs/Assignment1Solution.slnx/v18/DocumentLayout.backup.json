@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NetInternship(Karad)\\AssginmentSolved\\Assignment1Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A413436D-5F0D-413C-8F42-C38789CB5859}|Assignment1Solution\\Assignment1Solution.csproj|d:\\.netinternship(karad)\\assginmentsolved\\assignment1solution\\assignment1solution\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A413436D-5F0D-413C-8F42-C38789CB5859}|Assignment1Solution\\Assignment1Solution.csproj|solutionrelative:assignment1solution\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NetInternship(Karad)\\AssginmentSolved\\Assignment1Solution\\Assignment1Solution\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1Solution\\Program.cs",
+              "ToolTip": "D:\\.NetInternship(Karad)\\AssginmentSolved\\Assignment1Solution\\Assignment1Solution\\Program.cs*",
+              "RelativeToolTip": "Assignment1Solution\\Program.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:44:34.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
