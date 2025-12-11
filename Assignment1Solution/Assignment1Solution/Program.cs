@@ -4,18 +4,23 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Enter student information: ");
-            Console.WriteLine("Enter student name");
-            string name = Console.ReadLine();
-            Console.WriteLine("Enter student roll no ");
-            int rollNO = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Enter student age");
-            int age = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("enter student course");
-            string course = Console.ReadLine();
+            Console.WriteLine("enter the number of students : ");
+            int n = Console.ReadLine
+            for (int i = 0; i < n; i++) {
+                Console.WriteLine("Enter student information: ");
+                Console.WriteLine("Enter student name");
+                string name = Console.ReadLine();
+                Console.WriteLine("Enter student roll no ");
+                int rollNO = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine("Enter student age");
+                int age = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine("enter student course");
+                string course = Console.ReadLine();
 
-            student stud1 = new student(name,rollNO,age,course);
-            stud1.dispaly();
+                student stud1 = new student(name, rollNO, age, course);
+                stud1.dispaly();
+            }
+            
            
 
         }
