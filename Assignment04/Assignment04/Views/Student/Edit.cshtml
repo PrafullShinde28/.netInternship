@@ -1,0 +1,35 @@
+﻿@model Assignment04.Models.Student
+
+<html>
+<head>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+</head>
+<body>
+
+    <form action="/Student/AfterEdit">
+        <table class="table table-bordered table table-hover border border-primary">
+
+            <tr class="table-info">
+                <td><input type="hidden" name="StudentId" value="@Model.StudentId" /></td>
+            </tr>
+            <tr class="table-info">
+                <td>Name</td>
+                <td><input type="text" name="StudName" value="@Model.StudName" /></td>
+            </tr>
+            <tr class="table-info">
+                <td>Age</td>
+                <td><input type="text" name="Age" value="@Model.Age" /></td>
+            </tr>
+            <tr class="table-info">
+                <td>CourseName</td>
+                <td><input type="text" name="CourseName" value="@Model.courses.First().CourseName" /></td>
+            </tr>
+            <tr class="table-info">
+                <td ><input type="submit" class=" btn btn-outline-info" /></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
+

@@ -1,0 +1,32 @@
+﻿@model Assignment04.Models.Student
+
+
+<html>
+<head>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+    </head>
+    <body>.
+    <form action="/Student/AfterCreate">
+        <table class="table table-bordered table table-hover border border-primary">
+            <tr class="table-info">
+                <td>Name</td>
+                <td><input type="text" name="StudName" /></td>
+            </tr>
+            <tr class="table-info">
+                <td>Age</td>
+                <td><input type="text" name="Age" /></td>
+            </tr>
+            <tr class="table-info">
+                <td>CourseName</td>
+                <td><input type="text" name="CourseName" /></td>
+            </tr>
+            <tr class="table-info">
+                <td ><input type="submit" class=" btn btn-outline-info" /></td>
+            </tr>
+        </table>
+    </form>
+  
+    </body>
+</html>
+

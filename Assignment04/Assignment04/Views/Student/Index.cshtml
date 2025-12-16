@@ -1,0 +1,44 @@
+﻿@model List<Assignment04.Models.Student>
+
+<html>
+<head>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+</head>
+
+<body class="bg-black">
+
+    <a href="/Student/Create" class="btn btn-outline-info">Add</a>
+
+    <table class="table table-bordered table table-hover border border-primary">
+        <thead>
+            <tr class="table-dark">
+                <th>StudentId</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>CourseId</th>
+                <th>CourseName</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        @foreach (var item in Model)
+        {
+            foreach (var c in item.courses)
+            {
+                <tr class="table-info">
+                    <td>@item.StudentId</td>
+                    <td>@item.StudName</td>
+                    <td>@item.Age</td>
+                    <td>@c.CourseId</td>
+                    <td>@c.CourseName</td>
+                    <td>
+                        <a class="btn btn-outline-info" href="/Student/Edit/@item.StudentId">Edit</a> |
+                        <a class="btn btn-outline-info" href="/Student/Delete/@item.StudentId">Delete</a>
+                    </td>
+                </tr>
+            }
+        }
+    </table>
+
+</body>
+</html>
